@@ -5,8 +5,7 @@ by SQL; nothing in this module does arithmetic beyond simple unit/percent
 conversions for display.
 
 Styling pattern (color palette, _layout/_empty_fig/_safe helpers) follows
-the biscuit-store reference app
-(github.com/SYLVESTER1922/stores-intelligence-assistant), adapted with
+the biscuit-store reference app, adapted with
 farm-appropriate branding rather than copied verbatim.
 """
 

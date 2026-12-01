@@ -502,7 +502,8 @@ rest are genuinely new real-data pages, not placeholders):
   button — the user's own "your call" latitude on this specific point.
 
 - **Reference app**: the user pointed at a sibling Netrisyl product,
-  `github.com/SYLVESTER1922/stores-intelligence-assistant` (the biscuit-store app — Chat, Intelligence Reports, Material Lookup, Data Coverage tabs), as
+  the biscuit-store app (a biscuit manufacturer's stores assistant: Chat,
+  Intelligence Reports, Material Lookup, Data Coverage tabs), as
   the pattern to follow. Cloned read-only into an isolated scratch folder (never the
   project directory, never modified), studied its tab structure, Plotly-in-`gr.Plot`
   charting, `gr.Blocks`/`gr.Tabs`/`gr.themes.Soft` layout, and its `_layout`/
